@@ -1,7 +1,4 @@
 def juego():
     puntaje = 100
-    print("juego iniciado | puntaje: {puntaje}")
-    
-    
-if __name__ == "__main__":
-    juego() 
+    intentos = 3
+    print(f"juego iniciado| puntaje: {puntaje} | intentos restantes: {intentos}")
