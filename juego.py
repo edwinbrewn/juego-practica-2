@@ -1,5 +1,6 @@
 def juego():
-    print("Iniciando videojuego...")
+    intentos = 3
+    print("juego iniciado | intentos restantes: {intentos}")
     
     
 if __name__ == "__main__":
